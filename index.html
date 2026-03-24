@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arena FPS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="layout">
+    <section class="hud">
+      <h1>Arena FPS</h1>
+      <p>Controls: Arrow keys move/turn, Mouse looks, Space shoots.</p>
+      <p class="hint">Click Play, then click the game area to lock cursor.</p>
+      <div class="stats">
+        <span id="playerHealth">Player HP: 100</span>
+        <span id="enemyHealth">Soldier HP: 100</span>
+      </div>
+      <button id="startButton" type="button">Play Game</button>
+      <p id="message">Defeat the soldier in the arena.</p>
+    </section>
+    <section class="game-wrap">
+      <canvas id="gameCanvas" width="960" height="540" aria-label="3D arena game"></canvas>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
